@@ -78,8 +78,8 @@
     <rect x="192" y="194" width="158" height="30" fill="#111115" stroke="#52525b" stroke-width="1"/>
     <text x="271" y="213" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="500"><tspan fill="#fafafa">✦ </tspan><tspan fill="#e4e4e7">Python &amp; Data</tspan></text>
 
-    <rect x="360" y="194" width="154" height="30" fill="#111115" stroke="#52525b" stroke-width="1"/>
-    <text x="437" y="213" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="500"><tspan fill="#fafafa">✦ </tspan><tspan fill="#e4e4e7">Linux &amp; Godot</tspan></text>
+    <rect x="360" y="194" width="174" height="30" fill="#111115" stroke="#52525b" stroke-width="1"/>
+    <text x="447" y="213" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="500"><tspan fill="#fafafa">✦ </tspan><tspan fill="#e4e4e7">SQL &amp; Automation</tspan></text>
 
     <!-- Right Panel: OMORI White Space Box -->
     <rect x="620" y="52" width="248" height="184" fill="#060608" stroke="#f0f6fc" stroke-width="1.4"/>
