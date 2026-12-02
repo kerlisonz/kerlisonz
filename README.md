@@ -2,7 +2,7 @@
   <img src="./assets/banner-whitespace.svg" alt="Kerlison Kennedy — Computer Science @ UERN | Software & Data" width="100%" />
 </p>
 
-I'm a Computer Science student at **UERN** who learns best by building across different layers of tech — connecting **front-end interfaces**, **back-end logic**, **data analysis**, and **automation**. Shipping real-time apps like *Inusual Chat* and interactive graph tools like *Dijkstra Visualizer* taught me how to combine clean UX with algorithms and solid back-end structure.
+I'm a Computer Science student at **UERN** who learns best by building across different layers of tech - connecting **front-end interfaces**, **back-end logic**, **data analysis**, and **automation**. Shipping real-time apps like *Inusual Chat* and interactive graph tools like *Dijkstra Visualizer* taught me how to combine clean UX with algorithms and solid back-end structure.
 
 Structuring OOP systems in Java (*Sistema Loja de Carros*), automating Linux & Wine setups (*OneScript-n-Play*), and working with Python, Pandas, and SQL sharpened how I model problems, streamline repetitive tasks, and organize data. Outside of web and data, I experiment with 2D pixel-art games and shaders in Godot 4.
 
