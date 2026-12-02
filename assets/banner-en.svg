@@ -1,93 +1,124 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 230" width="100%" role="img" aria-label="Kerlison Kennedy — Computer Science Student and Front-end Developer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="100%" role="img" aria-label="Kerlison Kennedy — Computer Science @ UERN | Software &amp; Data">
   <defs>
-    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0d1117"/>
-      <stop offset="55%" stop-color="#111822"/>
-      <stop offset="100%" stop-color="#0d1117"/>
+    <linearGradient id="voidBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09090b"/>
+      <stop offset="60%" stop-color="#111115"/>
+      <stop offset="100%" stop-color="#09090b"/>
     </linearGradient>
 
-    <radialGradient id="emeraldGlow" cx="84%" cy="18%" r="52%">
-      <stop offset="0%" stop-color="#3fb950" stop-opacity="0.16"/>
-      <stop offset="55%" stop-color="#2ea043" stop-opacity="0.05"/>
-      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    <radialGradient id="whiteSpaceGlow" cx="82%" cy="48%" r="34%">
+      <stop offset="0%" stop-color="#fafafa" stop-opacity="0.10"/>
+      <stop offset="50%" stop-color="#a1a1aa" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#09090b" stop-opacity="0"/>
     </radialGradient>
 
-    <radialGradient id="secondaryGlow" cx="12%" cy="92%" r="42%">
-      <stop offset="0%" stop-color="#2ea043" stop-opacity="0.08"/>
-      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
-    </radialGradient>
-
-    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#30363d" opacity="0.28"/>
+    <pattern id="sketchLines" width="900" height="18" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="18" x2="900" y2="18" stroke="#27272a" stroke-width="0.6" opacity="0.32"/>
     </pattern>
 
-    <clipPath id="cardClip">
-      <rect x="1" y="1" width="898" height="228" rx="14"/>
+    <clipPath id="omoriFrame">
+      <rect x="2" y="2" width="896" height="256" rx="4"/>
     </clipPath>
 
     <style>
-      @keyframes blink {
-        0%, 49% { opacity: 1; }
-        50%, 100% { opacity: 0; }
+      @keyframes sway {
+        0%, 100% { transform: rotate(-1.6deg); }
+        50% { transform: rotate(1.6deg); }
       }
-      @keyframes pulse {
-        0%, 100% { opacity: 1; }
-        50% { opacity: 0.45; }
+      @keyframes twinkle {
+        0%, 100% { opacity: 0.85; }
+        50% { opacity: 0.25; }
       }
-      .cursor { animation: blink 1.1s steps(1, end) infinite; }
-      .status-dot { animation: pulse 2.2s ease-in-out infinite; }
+      @keyframes blinkEyes {
+        0%, 92%, 100% { transform: scaleY(1); }
+        96% { transform: scaleY(0.1); }
+      }
+      .bulb-sway {
+        transform-origin: 744px 56px;
+        animation: sway 5.6s ease-in-out infinite;
+      }
+      .star-a { animation: twinkle 3.2s ease-in-out infinite; }
+      .star-b { animation: twinkle 4.4s ease-in-out infinite 1.1s; }
+      .cat-eyes {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: blinkEyes 5.2s ease-in-out infinite;
+      }
     </style>
   </defs>
 
-  <g clip-path="url(#cardClip)">
-    <!-- Base & ambient glows -->
-    <rect x="0" y="0" width="900" height="230" fill="url(#bgGrad)"/>
-    <rect x="0" y="0" width="900" height="230" fill="url(#dotGrid)"/>
-    <rect x="0" y="0" width="900" height="230" fill="url(#emeraldGlow)"/>
-    <rect x="0" y="0" width="900" height="230" fill="url(#secondaryGlow)"/>
+  <g clip-path="url(#omoriFrame)">
+    <!-- Base, notebook lines & glow -->
+    <rect x="0" y="0" width="900" height="260" fill="url(#voidBg)"/>
+    <rect x="0" y="0" width="900" height="260" fill="url(#sketchLines)"/>
+    <rect x="0" y="0" width="900" height="260" fill="url(#whiteSpaceGlow)"/>
 
-    <!-- Terminal top bar -->
-    <rect x="0" y="0" width="900" height="38" fill="#161b22"/>
-    <line x1="0" y1="38" x2="900" y2="38" stroke="#30363d" stroke-width="1"/>
+    <!-- Inner inset border -->
+    <rect x="8" y="8" width="884" height="244" rx="2" fill="none" stroke="#27272a" stroke-width="1"/>
 
-    <!-- Window controls -->
-    <circle cx="24" cy="19" r="5.5" fill="#ff5f56"/>
-    <circle cx="42" cy="19" r="5.5" fill="#ffbd2e"/>
-    <circle cx="60" cy="19" r="5.5" fill="#27c93f"/>
+    <!-- Top editorial header bar -->
+    <line x1="8" y1="38" x2="892" y2="38" stroke="#27272a" stroke-width="1"/>
+    <text x="26" y="27" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="2.2" fill="#71717a">WHITE SPACE // PROFILE</text>
+    <text x="874" y="27" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.8" fill="#a1a1aa">UERN · COMPUTER SCIENCE</text>
 
-    <!-- Window title -->
-    <text x="450" y="23" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#8b949e">kerlison@dev: ~/profile</text>
+    <!-- Left Editorial Block -->
+    <text x="36" y="74" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="2" fill="#71717a">✦  WAITING FOR SOMETHING TO BUILD</text>
 
-    <!-- Status pill -->
-    <rect x="726" y="8" width="154" height="22" rx="11" fill="#0d1117" stroke="#2ea043" stroke-opacity="0.55" stroke-width="1"/>
-    <circle cx="740" cy="19" r="3.5" fill="#3fb950" class="status-dot"/>
-    <text x="750" y="23" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#56d364">Open to Dev roles</text>
+    <text x="36" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" fill="#fafafa" letter-spacing="-1">Kerlison Kennedy</text>
 
-    <!-- Terminal prompt -->
-    <text x="42" y="76" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="600">
-      <tspan fill="#3fb950">$</tspan><tspan fill="#8b949e"> whoami</tspan>
-    </text>
+    <rect x="36" y="136" width="64" height="2.5" fill="#fafafa"/>
+    <rect x="106" y="137" width="140" height="0.8" fill="#3f3f46"/>
 
-    <!-- Hero Title -->
-    <text x="42" y="124" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="42" font-weight="800" fill="#f0f6fc" letter-spacing="-0.6">Kerlison Kennedy<tspan class="cursor" fill="#3fb950" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="700" dx="4">_</tspan></text>
+    <text x="36" y="166" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="500" fill="#a1a1aa">Software Development  ·  Data Analysis  ·  Automation</text>
 
-    <!-- Subtitle -->
-    <text x="42" y="156" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#8b949e">Computer Science Student  ·  Front-end Dev  ·  Linux &amp; System Customization</text>
+    <!-- OMORI menu-style focus boxes -->
+    <rect x="36" y="194" width="146" height="30" fill="#111115" stroke="#52525b" stroke-width="1"/>
+    <text x="109" y="213" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="500"><tspan fill="#fafafa">✦ </tspan><tspan fill="#e4e4e7">Web &amp; Apps</tspan></text>
 
-    <!-- Accent chips -->
-    <rect x="42" y="176" width="166" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
-    <text x="125" y="194" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="500"><tspan fill="#3fb950">&gt;_ </tspan><tspan fill="#e6edf3">Web &amp; Front-end</tspan></text>
+    <rect x="192" y="194" width="158" height="30" fill="#111115" stroke="#52525b" stroke-width="1"/>
+    <text x="271" y="213" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="500"><tspan fill="#fafafa">✦ </tspan><tspan fill="#e4e4e7">Python &amp; Data</tspan></text>
 
-    <rect x="218" y="176" width="154" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
-    <text x="295" y="194" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="500"><tspan fill="#3fb950">&gt;_ </tspan><tspan fill="#e6edf3">Linux &amp; Shell</tspan></text>
+    <rect x="360" y="194" width="154" height="30" fill="#111115" stroke="#52525b" stroke-width="1"/>
+    <text x="437" y="213" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="500"><tspan fill="#fafafa">✦ </tspan><tspan fill="#e4e4e7">Linux &amp; Godot</tspan></text>
 
-    <rect x="382" y="176" width="144" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
-    <text x="454" y="194" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="500"><tspan fill="#3fb950">&gt;_ </tspan><tspan fill="#e6edf3">2D Game Dev</tspan></text>
+    <!-- Right Panel: OMORI White Space Box -->
+    <rect x="620" y="52" width="248" height="184" fill="#060608" stroke="#f0f6fc" stroke-width="1.4"/>
+    <rect x="624" y="56" width="240" height="176" fill="none" stroke="#27272a" stroke-width="1"/>
 
-    <!-- Git branch tag -->
-    <text x="858" y="194" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5"><tspan fill="#3fb950">git:(</tspan><tspan fill="#e6edf3">main</tspan><tspan fill="#3fb950">)</tspan></text>
+    <!-- Dashed aura rings -->
+    <circle cx="744" cy="126" r="36" fill="none" stroke="#3f3f46" stroke-width="0.9" stroke-dasharray="2 5" opacity="0.7"/>
+    <circle cx="744" cy="126" r="54" fill="none" stroke="#27272a" stroke-width="0.8" stroke-dasharray="2 7" opacity="0.55"/>
+
+    <!-- Hanging Black Lightbulb -->
+    <g class="bulb-sway">
+      <line x1="744" y1="56" x2="744" y2="96" stroke="#a1a1aa" stroke-width="1.2"/>
+      <rect x="737" y="96" width="14" height="8" rx="1" fill="#18181b" stroke="#fafafa" stroke-width="1.3"/>
+      <path d="M 737 104 C 728 109, 725 121, 731 131 C 734 135, 737 138, 737 143 L 751 143 C 751 138, 754 135, 757 131 C 763 121, 760 109, 751 104 Z" fill="#050507" stroke="#fafafa" stroke-width="1.5" stroke-linejoin="round"/>
+      <path d="M 741 143 L 741 127 L 737 121 M 747 143 L 747 127 L 751 121 M 739 121 Q 744 125 749 121" fill="none" stroke="#fafafa" stroke-width="1" stroke-opacity="0.85" stroke-linecap="round"/>
+    </g>
+
+    <!-- Floor line + Minimalist Mewo-inspired cat -->
+    <line x1="668" y1="216" x2="820" y2="216" stroke="#27272a" stroke-width="1"/>
+    <g>
+      <!-- Tail -->
+      <path d="M 757 213 Q 771 213 771 202 Q 771 198 767 198" fill="none" stroke="#fafafa" stroke-width="1.4" stroke-linecap="round"/>
+      <!-- Body -->
+      <path d="M 731 216 C 730 205, 735 198, 744 198 C 753 198, 758 205, 757 216 Z" fill="#050507" stroke="#fafafa" stroke-width="1.4" stroke-linejoin="round"/>
+      <!-- Head & Ears -->
+      <path d="M 734 198 L 734 185 L 740 190 L 748 190 L 754 185 L 754 198 C 754 203, 734 203, 734 198 Z" fill="#050507" stroke="#fafafa" stroke-width="1.4" stroke-linejoin="round"/>
+      <!-- Blinking Eyes -->
+      <g class="cat-eyes">
+        <rect x="739" y="194" width="2.2" height="2.4" rx="0.5" fill="#fafafa"/>
+        <rect x="747" y="194" width="2.2" height="2.4" rx="0.5" fill="#fafafa"/>
+      </g>
+    </g>
+
+    <!-- 4-point sketchbook stars -->
+    <path d="M654 84 L655.3 87.7 L659 89 L655.3 90.3 L654 94 L652.7 90.3 L649 89 L652.7 87.7 Z" fill="#fafafa" class="star-a"/>
+    <path d="M826 92 L827.1 95 L830.1 96.1 L827.1 97.2 L826 100.2 L824.9 97.2 L821.9 96.1 L824.9 95 Z" fill="#a1a1aa" class="star-b"/>
+    <path d="M664 170 L665.1 173 L668.1 174.1 L665.1 175.2 L664 178.2 L662.9 175.2 L659.9 174.1 L662.9 173 Z" fill="#71717a"/>
   </g>
 
-  <!-- Outer border -->
-  <rect x="1" y="1" width="898" height="228" rx="14" fill="none" stroke="#30363d" stroke-width="1.5"/>
+  <!-- Outer crisp white frame -->
+  <rect x="2" y="2" width="896" height="256" rx="4" fill="none" stroke="#f0f6fc" stroke-width="1.8"/>
 </svg>
