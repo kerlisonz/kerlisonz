@@ -4,7 +4,7 @@
 
 I study Computer Science at **UERN** and spend most of my time building web software, working with data, and automating repetitive workflows. Projects like *Inusual Chat* (real-time video and messaging) and *Dijkstra Visualizer* (interactive shortest-path graphs) come from enjoying both clean interfaces and the algorithms underneath them.
 
-Day to day, I use Python, Pandas, and SQL to organize data and automate routines, alongside OOP systems in Java (*Sistema Loja de Carros*) and Bash scripts for Linux setups (*OneScript-n-Play*). In my free time, I also build 2D pixel-art games and custom shaders in Godot 4.
+Day to day, I use Python, Pandas, and SQL to organize data and automate routines, alongside OOP systems in Java (*Sistema Loja de Carros*) and Bash scripts for Linux setups (*OneScript-n-Play*). In my free time, I also build 2D pixel-art games and custom shaders in Godot.
 
 <p align="center">
   <img src="./assets/divider-flow.svg" alt="" width="100%" />
