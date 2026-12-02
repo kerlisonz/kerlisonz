@@ -1,0 +1,188 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="100%" role="img" aria-label="Kerlison Kennedy — Computer Science @ UERN | Software &amp; Data">
+  <defs>
+    <linearGradient id="voidBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09090b"/>
+      <stop offset="60%" stop-color="#111115"/>
+      <stop offset="100%" stop-color="#09090b"/>
+    </linearGradient>
+
+    <radialGradient id="whiteSpaceGlow" cx="82%" cy="48%" r="34%">
+      <stop offset="0%" stop-color="#fafafa" stop-opacity="0.10"/>
+      <stop offset="50%" stop-color="#a1a1aa" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#09090b" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="screenGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fafafa" stop-opacity="0.18"/>
+      <stop offset="50%" stop-color="#fafafa" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#fafafa" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="sketchLines" width="900" height="18" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="18" x2="900" y2="18" stroke="#27272a" stroke-width="0.6" opacity="0.32"/>
+    </pattern>
+
+    <filter id="sketchWobble" x="-8%" y="-8%" width="116%" height="116%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="2" seed="2" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="1.2" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+
+    <clipPath id="omoriFrame">
+      <rect x="2" y="2" width="896" height="256" rx="4"/>
+    </clipPath>
+
+    <style>
+      @keyframes sway {
+        0%, 100% { transform: rotate(-1.6deg); }
+        50% { transform: rotate(1.6deg); }
+      }
+      @keyframes twinkle {
+        0%, 100% { opacity: 0.85; }
+        50% { opacity: 0.25; }
+      }
+      @keyframes blinkEyes {
+        0%, 92%, 100% { transform: scaleY(1); }
+        96% { transform: scaleY(0.1); }
+      }
+      @keyframes typePaw {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-1.4px); }
+      }
+      @keyframes screenPulse {
+        0%, 100% { opacity: 0.84; }
+        50% { opacity: 1; }
+      }
+      @keyframes spin {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      .bulb-sway {
+        transform-origin: 744px 56px;
+        animation: sway 5.6s ease-in-out infinite;
+      }
+      .ring-inner {
+        transform-origin: 744px 126px;
+        animation: spin 46s linear infinite;
+      }
+      .ring-outer {
+        transform-origin: 744px 126px;
+        animation: spin 68s linear infinite reverse;
+      }
+      .star-a { animation: twinkle 3.2s ease-in-out infinite; }
+      .star-b { animation: twinkle 4.4s ease-in-out infinite 1.1s; }
+      .screen-glow { animation: screenPulse 1.8s ease-in-out infinite; }
+      .cat-eyes {
+        transform-origin: 726.5px 192.1px;
+        animation: blinkEyes 5.2s ease-in-out infinite;
+      }
+      .cat-paw-front {
+        animation: typePaw 0.64s ease-in-out infinite;
+      }
+      .cat-paw-back {
+        animation: typePaw 0.64s ease-in-out infinite 0.32s;
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#omoriFrame)">
+    <!-- Base, notebook lines & glow -->
+    <rect x="0" y="0" width="900" height="260" fill="url(#voidBg)"/>
+    <rect x="0" y="0" width="900" height="260" fill="url(#sketchLines)"/>
+    <rect x="0" y="0" width="900" height="260" fill="url(#whiteSpaceGlow)"/>
+
+    <!-- Inner inset border -->
+    <rect x="8" y="8" width="884" height="244" rx="2" fill="none" stroke="#27272a" stroke-width="1"/>
+
+    <!-- Top editorial header bar -->
+    <line x1="8" y1="38" x2="892" y2="38" stroke="#27272a" stroke-width="1"/>
+    <text x="26" y="27" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="2.2" fill="#71717a">WHITE SPACE // PROFILE</text>
+    <text x="874" y="27" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.8" fill="#a1a1aa">UERN · COMPUTER SCIENCE</text>
+
+    <!-- Left Editorial Block -->
+    <text x="36" y="74" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="2"><tspan fill="#fafafa">✦</tspan><tspan fill="#a1a1aa">  WAITING FOR SOMETHING TO BUILD</tspan></text>
+
+    <text x="36" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" fill="#fafafa" letter-spacing="-1">Kerlison Kennedy</text>
+
+    <rect x="36" y="136" width="64" height="2.5" fill="#fafafa"/>
+    <rect x="106" y="137" width="140" height="0.8" fill="#3f3f46"/>
+
+    <text x="36" y="166" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="500" fill="#a1a1aa">Software Development  ·  Data Analysis  ·  Automation</text>
+
+    <!-- OMORI menu-style focus boxes (double-framed to match White Space box) -->
+    <!-- Selected item -->
+    <rect x="36" y="194" width="146" height="30" fill="#0d0d11" stroke="#fafafa" stroke-width="1.4"/>
+    <rect x="39" y="197" width="140" height="24" fill="none" stroke="#3f3f46" stroke-width="0.8"/>
+    <text x="109" y="213" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600"><tspan fill="#fafafa">▸ </tspan><tspan fill="#fafafa">Web &amp; Apps</tspan></text>
+
+    <rect x="192" y="194" width="158" height="30" fill="#0b0b0f" stroke="#a1a1aa" stroke-width="1.1"/>
+    <rect x="195" y="197" width="152" height="24" fill="none" stroke="#27272a" stroke-width="0.8"/>
+    <text x="271" y="213" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="500"><tspan fill="#fafafa">✦ </tspan><tspan fill="#e4e4e7">Python &amp; Data</tspan></text>
+
+    <rect x="360" y="194" width="174" height="30" fill="#0b0b0f" stroke="#a1a1aa" stroke-width="1.1"/>
+    <rect x="363" y="197" width="168" height="24" fill="none" stroke="#27272a" stroke-width="0.8"/>
+    <text x="447" y="213" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="500"><tspan fill="#fafafa">✦ </tspan><tspan fill="#e4e4e7">SQL &amp; Automation</tspan></text>
+
+    <!-- Right Panel: OMORI White Space Box -->
+    <rect x="620" y="52" width="248" height="184" fill="#060608" stroke="#f0f6fc" stroke-width="1.4"/>
+    <rect x="624" y="56" width="240" height="176" fill="none" stroke="#27272a" stroke-width="1"/>
+
+    <!-- Dashed aura rings (slow opposing rotation) -->
+    <circle cx="744" cy="126" r="36" fill="none" stroke="#52525b" stroke-width="0.95" stroke-dasharray="2 5" opacity="0.8" class="ring-inner"/>
+    <circle cx="744" cy="126" r="54" fill="none" stroke="#3f3f46" stroke-width="0.85" stroke-dasharray="2 7" opacity="0.7" class="ring-outer"/>
+
+    <!-- Soft pulsing screen glow -->
+    <circle cx="758" cy="200" r="34" fill="url(#screenGlow)" class="screen-glow"/>
+
+    <!-- Hand-drawn sketchbook illustration group -->
+    <g filter="url(#sketchWobble)">
+      <!-- Hanging Black Lightbulb -->
+      <g class="bulb-sway">
+        <line x1="744" y1="56" x2="744" y2="92" stroke="#a1a1aa" stroke-width="1.2"/>
+        <!-- Socket with subtle threads -->
+        <rect x="738" y="92" width="12" height="9" rx="1.5" fill="#18181b" stroke="#fafafa" stroke-width="1.3"/>
+        <line x1="739" y1="95.5" x2="749" y2="95.5" stroke="#71717a" stroke-width="0.8"/>
+        <line x1="739" y1="98.5" x2="749" y2="98.5" stroke="#71717a" stroke-width="0.8"/>
+        <!-- Rounded bottom bulb -->
+        <path d="M 739 101 C 739 107, 728 113, 728 125 C 728 136, 735 144, 744 144 C 753 144, 760 136, 760 125 C 760 113, 749 107, 749 101 Z" fill="#050507" stroke="#fafafa" stroke-width="1.5" stroke-linejoin="round"/>
+        <!-- Filament descending from socket -->
+        <path d="M 741 101 L 741 118 L 738 124 M 747 101 L 747 118 L 750 124 M 738 124 Q 744 129 750 124" fill="none" stroke="#fafafa" stroke-width="1" stroke-opacity="0.85" stroke-linecap="round"/>
+      </g>
+
+      <!-- Floor line + Minimalist Mewo-inspired cat at a computer -->
+      <line x1="668" y1="216" x2="820" y2="216" stroke="#27272a" stroke-width="1"/>
+      <g>
+        <!-- Tail -->
+        <path d="M 712 213 Q 698 213 698 202 Q 698 197 703 197" fill="none" stroke="#fafafa" stroke-width="1.4" stroke-linecap="round"/>
+        <!-- Body -->
+        <path d="M 710 216 C 709 204, 714 198, 724 198 C 733 198, 737.5 204, 736.5 216 Z" fill="#050507" stroke="#fafafa" stroke-width="1.4" stroke-linejoin="round"/>
+        <!-- Rounded Mewo-style Head & Ears -->
+        <path d="M 713.5 193 C 713 189, 713.8 184.5, 714.5 181 L 720.5 185.5 Q 724.5 184.5 728.5 185.5 L 734.5 181 C 735.2 184.5, 736 189, 735.5 193 C 736.5 197.8, 731.8 201, 724.5 201 C 717.2 201, 712.5 197.8, 713.5 193 Z" fill="#050507" stroke="#fafafa" stroke-width="1.4" stroke-linejoin="round"/>
+        <!-- Blinking Eyes (looking at the screen) -->
+        <g class="cat-eyes">
+          <rect x="722" y="191" width="2.1" height="2.3" rx="0.6" fill="#fafafa"/>
+          <rect x="729" y="191" width="2.1" height="2.3" rx="0.6" fill="#fafafa"/>
+        </g>
+        <!-- Laptop (aligned 3/4 perspective) -->
+        <polygon points="739,216 761,216 773,210 751,210" fill="#18181b" stroke="#fafafa" stroke-width="1.2" stroke-linejoin="round"/>
+        <line x1="746" y1="213.5" x2="758" y2="213.5" stroke="#52525b" stroke-width="0.8" stroke-linecap="round"/>
+        <line x1="750" y1="211.8" x2="762" y2="211.8" stroke="#52525b" stroke-width="0.8" stroke-linecap="round"/>
+        <polygon points="761,216 773,210 776,188 764,194" fill="#09090b" stroke="#fafafa" stroke-width="1.3" stroke-linejoin="round"/>
+        <polygon points="763,212.5 771.5,208.25 774,191.25 765.5,195.5" fill="#f0f6fc" fill-opacity="0.2"/>
+        <line x1="766.8" y1="199.5" x2="772" y2="196.9" stroke="#fafafa" stroke-width="1" stroke-linecap="round"/>
+        <line x1="766.2" y1="203.2" x2="770.2" y2="201.2" stroke="#a1a1aa" stroke-width="1" stroke-linecap="round"/>
+        <line x1="765.6" y1="206.8" x2="768.2" y2="205.5" stroke="#fafafa" stroke-width="1" stroke-linecap="round"/>
+        <!-- Alternating rounded typing paws -->
+        <path d="M 735 205.5 Q 742 205 748 209.5 Q 749 211 747 211.5 Q 741 210 735 209" fill="#050507" stroke="#d4d4d8" stroke-width="1.2" stroke-linejoin="round" class="cat-paw-back"/>
+        <path d="M 732 208 Q 739 208 745 212 Q 746 213.8 743.8 214.2 Q 738 213 732 211.5" fill="#050507" stroke="#fafafa" stroke-width="1.3" stroke-linejoin="round" class="cat-paw-front"/>
+      </g>
+    </g>
+
+    <!-- 4-point sketchbook stars -->
+    <path d="M654 84 L655.3 87.7 L659 89 L655.3 90.3 L654 94 L652.7 90.3 L649 89 L652.7 87.7 Z" fill="#fafafa" class="star-a"/>
+    <path d="M826 92 L827.1 95 L830.1 96.1 L827.1 97.2 L826 100.2 L824.9 97.2 L821.9 96.1 L824.9 95 Z" fill="#a1a1aa" class="star-b"/>
+    <path d="M664 170 L665.1 173 L668.1 174.1 L665.1 175.2 L664 178.2 L662.9 175.2 L659.9 174.1 L662.9 173 Z" fill="#71717a"/>
+  </g>
+
+  <!-- Outer crisp white frame -->
+  <rect x="2" y="2" width="896" height="256" rx="4" fill="none" stroke="#f0f6fc" stroke-width="1.8"/>
+</svg>
