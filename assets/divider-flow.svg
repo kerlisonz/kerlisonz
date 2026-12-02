@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 22" width="100%" role="presentation">
+  <defs>
+    <linearGradient id="baseRule" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#27272a" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#3f3f46" stop-opacity="0.72"/>
+      <stop offset="50%" stop-color="#71717a" stop-opacity="0.85"/>
+      <stop offset="82%" stop-color="#3f3f46" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#27272a" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="lightStream" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fafafa" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#fafafa" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#fafafa" stop-opacity="0"/>
+    </linearGradient>
+
+    <clipPath id="streamClip">
+      <rect x="60" y="9" width="780" height="4"/>
+    </clipPath>
+
+    <style>
+      @keyframes streamSlide {
+        0% { transform: translateX(-180px); opacity: 0; }
+        15% { opacity: 0.9; }
+        80% { opacity: 0.9; }
+        100% { transform: translateX(820px); opacity: 0; }
+      }
+      @keyframes centerStarBreathe {
+        0%, 100% { transform: scale(1) rotate(0deg); opacity: 0.95; }
+        50% { transform: scale(0.82) rotate(12deg); opacity: 0.48; }
+      }
+      @keyframes sideDotPulse {
+        0%, 100% { opacity: 0.3; transform: scale(0.85); }
+        50% { opacity: 0.9; transform: scale(1.2); }
+      }
+      .stream { animation: streamSlide 6.8s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+      .c-star {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: centerStarBreathe 4.4s ease-in-out infinite;
+      }
+      .dot-l {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: sideDotPulse 3.6s ease-in-out infinite;
+      }
+      .dot-r {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: sideDotPulse 3.6s ease-in-out infinite 1.8s;
+      }
+    </style>
+  </defs>
+
+  <rect x="40" y="10.5" width="820" height="1" fill="url(#baseRule)"/>
+  <g clip-path="url(#streamClip)">
+    <rect x="60" y="10.2" width="160" height="1.6" fill="url(#lightStream)" class="stream"/>
+  </g>
+
+  <!-- Center dark mask behind star so line never cuts through star -->
+  <rect x="430" y="4" width="40" height="14" fill="#0d1117" fill-opacity="0"/>
+  <circle cx="434" cy="11" r="1.3" fill="#71717a" class="dot-l"/>
+  <path d="M450 5.2 L451.5 9.5 L455.8 11 L451.5 12.5 L450 16.8 L448.5 12.5 L444.2 11 L448.5 9.5 Z" fill="#fafafa" class="c-star"/>
+  <circle cx="466" cy="11" r="1.3" fill="#71717a" class="dot-r"/>
+</svg>
