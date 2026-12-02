@@ -1,0 +1,215 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="100%" role="img" aria-label="Kerlison Kennedy — Computer Science @ UERN | Software &amp; Data">
+  <defs>
+    <linearGradient id="voidBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09090b"/>
+      <stop offset="60%" stop-color="#111115"/>
+      <stop offset="100%" stop-color="#09090b"/>
+    </linearGradient>
+
+    <radialGradient id="whiteSpaceGlow" cx="82%" cy="48%" r="34%">
+      <stop offset="0%" stop-color="#fafafa" stop-opacity="0.10"/>
+      <stop offset="50%" stop-color="#a1a1aa" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#09090b" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="graphGlow" cx="50%" cy="50%" r="52%">
+      <stop offset="0%" stop-color="#fafafa" stop-opacity="0.11"/>
+      <stop offset="55%" stop-color="#a1a1aa" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#060608" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="sketchLines" width="900" height="18" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="18" x2="900" y2="18" stroke="#27272a" stroke-width="0.6" opacity="0.32"/>
+    </pattern>
+
+    <pattern id="graphGrid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M 16 0 L 0 0 0 16" fill="none" stroke="#18181b" stroke-width="0.7"/>
+    </pattern>
+
+    <clipPath id="omoriFrame">
+      <rect x="2" y="2" width="896" height="256" rx="4"/>
+    </clipPath>
+
+    <clipPath id="panelInnerClip">
+      <rect x="624" y="56" width="240" height="176"/>
+    </clipPath>
+
+    <style>
+      @keyframes flowDash {
+        from { stroke-dashoffset: 64; }
+        to { stroke-dashoffset: 0; }
+      }
+      @keyframes nodePulse {
+        0%, 100% { opacity: 0.9; transform: scale(1); }
+        50% { opacity: 0.35; transform: scale(1.18); }
+      }
+      @keyframes twinkle {
+        0%, 100% { opacity: 0.85; }
+        50% { opacity: 0.25; }
+      }
+      @keyframes barPulse {
+        0%, 100% { opacity: 0.4; }
+        50% { opacity: 0.95; }
+      }
+      @keyframes ringSpin {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      .flow-path {
+        stroke-dasharray: 14 26;
+        animation: flowDash 2.2s linear infinite;
+      }
+      .ring-src {
+        transform-origin: 650px 134px;
+        animation: ringSpin 24s linear infinite;
+      }
+      .ring-dst {
+        transform-origin: 838px 122px;
+        animation: nodePulse 2.8s ease-in-out infinite;
+      }
+      .star-a { animation: twinkle 3.2s ease-in-out infinite; }
+      .star-b { animation: twinkle 4.4s ease-in-out infinite 1.2s; }
+      .bar-1 { animation: barPulse 2.4s ease-in-out infinite 0.0s; }
+      .bar-2 { animation: barPulse 2.4s ease-in-out infinite 0.3s; }
+      .bar-3 { animation: barPulse 2.4s ease-in-out infinite 0.6s; }
+      .bar-4 { animation: barPulse 2.4s ease-in-out infinite 0.9s; }
+      .bar-5 { animation: barPulse 2.4s ease-in-out infinite 1.2s; }
+      .bar-6 { animation: barPulse 2.4s ease-in-out infinite 1.5s; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#omoriFrame)">
+    <!-- Base, notebook lines & glow -->
+    <rect x="0" y="0" width="900" height="260" fill="url(#voidBg)"/>
+    <rect x="0" y="0" width="900" height="260" fill="url(#sketchLines)"/>
+    <rect x="0" y="0" width="900" height="260" fill="url(#whiteSpaceGlow)"/>
+
+    <!-- Inner inset border -->
+    <rect x="8" y="8" width="884" height="244" rx="2" fill="none" stroke="#27272a" stroke-width="1"/>
+
+    <!-- Top editorial header bar -->
+    <line x1="8" y1="38" x2="892" y2="38" stroke="#27272a" stroke-width="1"/>
+    <text x="26" y="27" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="2.2" fill="#71717a">WHITE SPACE // PROFILE</text>
+    <text x="874" y="27" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.8" fill="#a1a1aa">UERN · COMPUTER SCIENCE</text>
+
+    <!-- Left Editorial Block -->
+    <text x="36" y="74" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="2"><tspan fill="#fafafa">✦</tspan><tspan fill="#a1a1aa">  WAITING FOR SOMETHING TO BUILD</tspan></text>
+
+    <text x="36" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" fill="#fafafa" letter-spacing="-1">Kerlison Kennedy</text>
+
+    <rect x="36" y="136" width="64" height="2.5" fill="#fafafa"/>
+    <rect x="106" y="137" width="140" height="0.8" fill="#3f3f46"/>
+
+    <text x="36" y="166" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="500" fill="#a1a1aa">Software Development  ·  Data Analysis  ·  Automation</text>
+
+    <!-- OMORI menu-style focus boxes (double-framed) -->
+    <rect x="36" y="194" width="146" height="30" fill="#0d0d11" stroke="#fafafa" stroke-width="1.4"/>
+    <rect x="39" y="197" width="140" height="24" fill="none" stroke="#3f3f46" stroke-width="0.8"/>
+    <text x="109" y="213" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600"><tspan fill="#fafafa">▸ </tspan><tspan fill="#fafafa">Web &amp; Apps</tspan></text>
+
+    <rect x="192" y="194" width="158" height="30" fill="#0b0b0f" stroke="#a1a1aa" stroke-width="1.1"/>
+    <rect x="195" y="197" width="152" height="24" fill="none" stroke="#27272a" stroke-width="0.8"/>
+    <text x="271" y="213" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="500"><tspan fill="#fafafa">✦ </tspan><tspan fill="#e4e4e7">Python &amp; Data</tspan></text>
+
+    <rect x="360" y="194" width="174" height="30" fill="#0b0b0f" stroke="#a1a1aa" stroke-width="1.1"/>
+    <rect x="363" y="197" width="168" height="24" fill="none" stroke="#27272a" stroke-width="0.8"/>
+    <text x="447" y="213" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="500"><tspan fill="#fafafa">✦ </tspan><tspan fill="#e4e4e7">SQL &amp; Automation</tspan></text>
+
+    <!-- Right Panel: Graph & Data Flow Module (OMORI Double Frame) -->
+    <rect x="620" y="52" width="248" height="184" fill="#060608" stroke="#f0f6fc" stroke-width="1.4"/>
+    <g clip-path="url(#panelInnerClip)">
+      <rect x="624" y="56" width="240" height="176" fill="url(#graphGrid)"/>
+      <circle cx="744" cy="136" r="82" fill="url(#graphGlow)"/>
+
+      <!-- Panel Top Bar -->
+      <rect x="624" y="56" width="240" height="21" fill="#0a0a0e"/>
+      <line x1="624" y1="77" x2="864" y2="77" stroke="#27272a" stroke-width="0.9"/>
+      <text x="633" y="70" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.6" font-weight="600" letter-spacing="1.2"><tspan fill="#fafafa">✦ </tspan><tspan fill="#d4d4d8">GRAPH // FLOW</tspan></text>
+      <text x="855" y="70" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.2" font-weight="500" fill="#71717a">O(E log V)</text>
+
+      <!-- Subtle corner stars -->
+      <path d="M642 90 L643 92.6 L645.6 93.6 L643 94.6 L642 97.2 L641 94.6 L638.4 93.6 L641 92.6 Z" fill="#a1a1aa" class="star-a"/>
+      <path d="M846 176 L846.8 178.2 L849 179 L846.8 179.8 L846 182 L845.2 179.8 L843 179 L845.2 178.2 Z" fill="#52525b" class="star-b"/>
+
+      <!-- Inactive / Secondary Graph Mesh Edges -->
+      <g stroke="#2e2e36" stroke-width="1.15" stroke-linecap="round">
+        <line x1="650" y1="134" x2="698" y2="96"/>
+        <line x1="698" y1="96" x2="766" y2="94"/>
+        <line x1="698" y1="96" x2="746" y2="138"/>
+        <line x1="766" y1="94" x2="746" y2="138"/>
+        <line x1="766" y1="94" x2="838" y2="122"/>
+        <line x1="698" y1="172" x2="792" y2="168"/>
+      </g>
+
+      <!-- Secondary Edge Weight Labels -->
+      <g font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7.5" fill="#52525b" text-anchor="middle">
+        <text x="668" y="111">3</text>
+        <text x="732" y="89">4</text>
+        <text x="727" y="113">3</text>
+        <text x="763" y="119">4</text>
+        <text x="805" y="102">4</text>
+        <text x="745" y="182">6</text>
+      </g>
+
+      <!-- Shortest Path Base & Animated Data Pulse (S -> B -> D -> E -> T, cost 2+2+2+3 = 9) -->
+      <polyline points="650,134 698,172 746,138 792,168 838,122" fill="none" stroke="#52525b" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+      <polyline points="650,134 698,172 746,138 792,168 838,122" fill="none" stroke="#b4b4bd" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round"/>
+      <polyline points="650,134 698,172 746,138 792,168 838,122" fill="none" stroke="#fafafa" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" class="flow-path"/>
+
+      <!-- Active Path Weights (placed cleanly off-line so path remains unbroken) -->
+      <g font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" font-weight="600" fill="#d4d4d8" text-anchor="middle">
+        <text x="666" y="162">2</text>
+        <text x="717" y="148">2</text>
+        <text x="774" y="147">2</text>
+        <text x="823" y="156">3</text>
+      </g>
+
+      <!-- Inactive Nodes (A, C) -->
+      <circle cx="698" cy="96" r="4.2" fill="#09090b" stroke="#52525b" stroke-width="1.2"/>
+      <circle cx="766" cy="94" r="4.2" fill="#09090b" stroke="#52525b" stroke-width="1.2"/>
+
+      <!-- Active Path Nodes (B, D, E) -->
+      <circle cx="698" cy="172" r="4.8" fill="#060608" stroke="#fafafa" stroke-width="1.5"/>
+      <circle cx="698" cy="172" r="1.8" fill="#fafafa"/>
+
+      <circle cx="746" cy="138" r="5" fill="#060608" stroke="#fafafa" stroke-width="1.5"/>
+      <circle cx="746" cy="138" r="2" fill="#fafafa"/>
+
+      <circle cx="792" cy="168" r="4.8" fill="#060608" stroke="#fafafa" stroke-width="1.5"/>
+      <circle cx="792" cy="168" r="1.8" fill="#fafafa"/>
+
+      <!-- Source Node (S) -->
+      <circle cx="650" cy="134" r="11.5" fill="none" stroke="#52525b" stroke-width="0.95" stroke-dasharray="2.5 3.5" class="ring-src"/>
+      <circle cx="650" cy="134" r="7.2" fill="#fafafa" stroke="#060608" stroke-width="1.2"/>
+      <text x="650" y="137" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.4" font-weight="800" fill="#060608">S</text>
+
+      <!-- Target Node (T) -->
+      <circle cx="838" cy="122" r="11.5" fill="none" stroke="#fafafa" stroke-width="0.95" stroke-opacity="0.55" class="ring-dst"/>
+      <circle cx="838" cy="122" r="7.2" fill="#060608" stroke="#fafafa" stroke-width="1.7"/>
+      <text x="838" y="125" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.4" font-weight="800" fill="#fafafa">T</text>
+
+      <!-- Panel Bottom Telemetry / Data Strip -->
+      <rect x="624" y="196" width="240" height="36" fill="#09090d"/>
+      <line x1="624" y1="196" x2="864" y2="196" stroke="#27272a" stroke-width="0.9"/>
+
+      <!-- Mini Data Throughput Sparkline -->
+      <g>
+        <rect x="634" y="216" width="3" height="6" rx="0.5" fill="#52525b" class="bar-1"/>
+        <rect x="639" y="211" width="3" height="11" rx="0.5" fill="#a1a1aa" class="bar-2"/>
+        <rect x="644" y="214" width="3" height="8" rx="0.5" fill="#71717a" class="bar-3"/>
+        <rect x="649" y="207" width="3" height="15" rx="0.5" fill="#fafafa" class="bar-4"/>
+        <rect x="654" y="212" width="3" height="10" rx="0.5" fill="#a1a1aa" class="bar-5"/>
+        <rect x="659" y="205" width="3" height="17" rx="0.5" fill="#fafafa" class="bar-6"/>
+        <rect x="664" y="209" width="3" height="13" rx="0.5" fill="#d4d4d8" class="bar-2"/>
+      </g>
+
+      <text x="674" y="217" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.2" font-weight="600" letter-spacing="0.8" fill="#a1a1aa">DATA · AUTO</text>
+      <text x="855" y="217" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.2" font-weight="600"><tspan fill="#fafafa">S → T</tspan><tspan fill="#52525b"> · </tspan><tspan fill="#71717a">COST </tspan><tspan fill="#fafafa">09</tspan></text>
+    </g>
+    <rect x="624" y="56" width="240" height="176" fill="none" stroke="#27272a" stroke-width="1"/>
+
+  </g>
+
+  <!-- Outer crisp white frame -->
+  <rect x="2" y="2" width="896" height="256" rx="4" fill="none" stroke="#f0f6fc" stroke-width="1.8"/>
+</svg>
