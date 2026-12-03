@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner-tmux-v1.svg" alt="Kerlison Kennedy — Computer Science @ UERN | Software Development, Data Analysis &amp; Automation" width="100%" />
+  <img src="./assets/banner-tmux-v2.svg" alt="Kerlison Kennedy — Computer Science @ UERN | Software Development, Data Analysis &amp; Automation" width="100%" />
 </p>
 
 I study Computer Science at **UERN** and spend most of my time building web software, working with data, and automating repetitive workflows. Projects like *Inusual Chat* (real-time video and messaging) and *Dijkstra Visualizer* (interactive shortest-path graphs) come from enjoying both clean interfaces and the algorithms underneath them.
